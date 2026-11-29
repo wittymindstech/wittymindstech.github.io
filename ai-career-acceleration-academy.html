@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Career Acceleration Academy | GenAI &amp; Agentic AI Training</title>
+  <meta name="description" content="Build practical Generative AI and Agentic AI skills in 30 days with hands-on projects, portfolio guidance, and career preparation from WittyMinds Technologies." />
+  <meta name="keywords" content="AI Career Acceleration Academy, GenAI training, Agentic AI training, AI career mentorship, RAG, LangGraph, MCP, AI projects" />
+  <link rel="canonical" href="https://wittymindstech.github.io/ai-career-acceleration-academy.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="30-Day AI Career Transformation Programme | WittyMinds Technologies" />
+  <meta property="og:description" content="Learn, build, and deploy practical GenAI and Agentic AI projects in a career-focused 30-day programme." />
+  <meta property="og:url" content="https://wittymindstech.github.io/ai-career-acceleration-academy.html" />
+  <meta property="og:image" content="https://images.pexels.com/photos/7979601/pexels-photo-7979601.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --text: #edf4ff;
+      --muted: #a9b8ce;
+      --accent: #22d3ee;
+      --border: rgba(148, 163, 184, 0.24);
+      --surface: rgba(14, 21, 38, 0.82);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(34, 211, 238, .14), transparent 34%),
+        radial-gradient(circle at 88% 20%, rgba(99, 102, 241, .18), transparent 32%),
+        linear-gradient(145deg, #040914 0%, #0a1222 50%, #0f1a31 100%);
+      color: var(--text);
+      font: 16px/1.65 'Manrope', sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, .brand { font-family: 'Outfit', sans-serif; line-height: 1.2; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin: 0 0 14px; }
+    p { color: var(--muted); margin: 0 0 16px; }
+    .container { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .topbar { position: sticky; top: 0; z-index: 5; background: rgba(7, 12, 24, .92); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; font-size: 1.08rem; color: #fff; }
+    .brand span { color: #34d399; }
+    .nav-links { display: flex; align-items: center; gap: 22px; color: var(--muted); font-weight: 700; }
+    .nav-links a:hover, footer a:hover { color: #fff; }
+    .hero { padding: 72px 0 60px; }
+    .hero-card { padding: clamp(24px, 5vw, 54px); border: 1px solid rgba(34, 211, 238, .32); border-radius: 24px; background: linear-gradient(135deg, rgba(34, 211, 238, .1), rgba(99, 102, 241, .14), rgba(14, 21, 38, .82)); box-shadow: 0 24px 70px rgba(0,0,0,.28); }
+    .eyebrow { display: inline-flex; gap: 9px; align-items: center; color: #9cecf5; font-size: .85rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 16px; }
+    .hero h1 { max-width: 860px; font-size: clamp(2.4rem, 6vw, 4.7rem); margin: 0 0 16px; }
+    .hero h2 { color: #a5f3fc; font-size: clamp(1.25rem, 3vw, 1.8rem); margin-bottom: 16px; }
+    .hero-copy { max-width: 800px; font-size: clamp(1.03rem, 2vw, 1.18rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 9px; padding: 13px 19px; border-radius: 11px; font-weight: 800; transition: transform .2s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { color: #061021; background: linear-gradient(90deg, var(--accent), #8b5cf6); box-shadow: 0 12px 26px rgba(79,70,229,.3); }
+    .btn-secondary { background: rgba(255,255,255,.07); border: 1px solid var(--border); }
+    .hero-image { width: 100%; max-height: 420px; margin-top: 28px; border: 1px solid var(--border); border-radius: 18px; object-fit: cover; object-position: center 42%; }
+    .tagline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+    .tagline span { padding: 12px; border: 1px solid var(--border); border-radius: 12px; text-align: center; color: #dce8f8; font-weight: 800; }
+    .section { padding: 64px 0; }
+    .section-alt { background: rgba(8,18,36,.72); border-block: 1px solid rgba(255,255,255,.07); }
+    .section-intro { max-width: 790px; margin-bottom: 26px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+    .card { padding: 22px; border: 1px solid var(--border); border-radius: 17px; background: var(--surface); }
+    .card i { color: var(--accent); font-size: 1.2rem; margin-bottom: 12px; }
+    .card h3 { margin: 0 0 9px; font-size: 1.15rem; }
+    .card p { margin: 0; }
+    .card-link { display: inline-flex; margin-top: 16px; color: #8bb8ff; font-weight: 800; }
+    .photo-card { padding: 0; overflow: hidden; }
+    .photo-card img { width: 100%; height: 100%; min-height: 260px; max-height: 360px; object-fit: cover; }
+    .photo-caption { padding: 15px 19px !important; }
+    .promise-card { border-color: rgba(34,211,238,.36); background: linear-gradient(125deg, rgba(34,211,238,.1), rgba(99,102,241,.12)); }
+    .promise-card h2 { margin-bottom: 12px; }
+    .promise-card p { color: #dce8f8; }
+    .fine-print { margin-top: 16px; padding: 16px; border-left: 3px solid #67e8f9; background: rgba(255,255,255,.04); font-size: .92rem; }
+    .fine-print p { margin: 0 0 8px; }
+    .fine-print p:last-child { margin-bottom: 0; }
+    .contact { display: flex; align-items: center; justify-content: space-between; gap: 22px; padding: 28px; border: 1px solid rgba(34,211,238,.32); border-radius: 20px; background: linear-gradient(135deg, rgba(34,211,238,.1), rgba(99,102,241,.12)); }
+    .contact h2 { margin-bottom: 8px; }
+    .contact p { margin: 0; }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 34px; background: rgba(4,9,20,.58); }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: .92rem; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .whatsapp-float { position: fixed; right: 20px; bottom: 20px; z-index: 6; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: #25d366; box-shadow: 0 10px 28px rgba(0,0,0,.35); font-size: 1.8rem; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .contact { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 560px) {
+      .nav { align-items: flex-start; flex-direction: column; justify-content: center; padding: 14px 0; gap: 8px; }
+      .nav-links { flex-wrap: wrap; gap: 8px 16px; font-size: .9rem; }
+      .hero { padding: 42px 0; }
+      .grid, .tagline { grid-template-columns: 1fr; }
+      .footer-row { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">wiTTyMinds<span> Technologies</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="#career-support">Career support</a>
+        <a href="#contact">Programme enquiry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-card">
+        <div class="eyebrow"><i class="fa-solid fa-graduation-cap"></i> AI Career Acceleration Academy (AICAA)</div>
+        <h1>DON'T FEAR AI.<br />BECOME AI-READY.</h1>
+        <h2>30 DAYS TO UPGRADE YOUR AI CAREER.</h2>
+        <p class="hero-copy"><strong>30-Day AI Career Transformation Programme</strong><br />Your Career. Your AI Skills. Your Next Opportunity.</p>
+        <p class="hero-copy">I help students, freshers and working professionals become industry-ready in Generative AI and Agentic AI within 30 days through hands-on projects, real-world applications and job-oriented skills aligned with current industry demands.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/918971599350?text=Hi%20WittyMinds%20Technologies%2C%20I%27d%20like%20to%20learn%20about%20the%2030-Day%20AI%20Career%20Transformation%20Programme." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Ask about the programme</a>
+          <a class="btn btn-secondary" href="#curriculum"><i class="fa-solid fa-list-check"></i> Explore the curriculum</a>
+        </div>
+        <div class="tagline" aria-label="Programme approach">
+          <span>Learn.</span><span>Build.</span><span>Deploy. Get Career-Ready.</span>
+        </div>
+        <img class="hero-image" src="https://images.pexels.com/photos/7979601/pexels-photo-7979601.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Professionals building a connection through a handshake" fetchpriority="high" />
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow"><i class="fa-solid fa-bullseye"></i> GenAI &amp; Agentic AI Career Mastery</div>
+          <h2>Become a GenAI &amp; Agentic AI professional with skills you can demonstrate.</h2>
+          <p>Build practical skills, develop production-oriented projects, upgrade your technical profile, and prepare to apply for emerging AI roles. The programme is designed for learners at different stages of their career—not as a promise of employment or placement.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><i class="fa-solid fa-code"></i><h3>For traditional developers</h3><p>Extend your software engineering experience with GenAI applications, AI agents, RAG, and modern AI architecture.</p></article>
+          <article class="card"><i class="fa-solid fa-user-graduate"></i><h3>For students and freshers</h3><p>Complement your studies with applied AI skills, portfolio projects, and interview preparation.</p></article>
+          <article class="card"><i class="fa-solid fa-route"></i><h3>For career switchers</h3><p>Explore a structured path into AI through practical learning and projects that demonstrate your progress.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="curriculum">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow"><i class="fa-solid fa-screwdriver-wrench"></i> What you'll work on</div>
+          <h2>Learn the concepts, then put them to work.</h2>
+          <p>Guided learning combines core concepts, implementation practice, and career preparation across the GenAI application stack.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Generative AI foundations</h3><p>Generative AI, large language models, and prompt engineering.</p></article>
+          <article class="card"><i class="fa-solid fa-database"></i><h3>RAG and knowledge systems</h3><p>Retrieval-augmented generation, embeddings, and vector databases.</p></article>
+          <article class="card"><i class="fa-solid fa-diagram-project"></i><h3>Agent development</h3><p>LangGraph, AI agent development, and agentic architecture.</p></article>
+          <article class="card"><i class="fa-solid fa-plug"></i><h3>Tools and integrations</h3><p>Model Context Protocol (MCP), Python, APIs, and integrations.</p></article>
+          <article class="card"><i class="fa-solid fa-laptop-code"></i><h3>Real-world AI applications</h3><p>Apply your skills to building and presenting practical AI applications.</p></article>
+          <article class="card"><i class="fa-solid fa-briefcase"></i><h3>Portfolio and interviews</h3><p>GitHub portfolio and resume projects, AI interview preparation, and career guidance.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid">
+          <article class="card photo-card">
+            <img src="https://images.pexels.com/photos/7979601/pexels-photo-7979601.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="A professional handshake representing collaboration and career growth" loading="lazy" />
+            <p class="photo-caption">Build skills through guided learning, practical work, and mentorship.</p>
+          </article>
+          <article class="card promise-card" style="grid-column: span 2;">
+            <div class="eyebrow"><i class="fa-solid fa-handshake-angle"></i> My promise</div>
+            <h2>Milestone-focused mentoring, beyond the initial 30 days.</h2>
+            <p>In 30 days, you'll build practical GenAI and Agentic AI skills, develop production-oriented projects, upgrade your technical profile and become better prepared to apply for emerging AI roles.</p>
+            <p>If you complete the programme and have not yet achieved the skill and project milestones agreed at enrolment, I will continue mentoring you at no additional training fee until you do.</p>
+            <div class="fine-print">
+              <p><strong>How the mentoring commitment works:</strong> The agreed skill and project milestones and participation expectations will be documented before enrolment. The continued mentoring commitment covers training fees; it does not guarantee employment, placement, interviews, or a particular salary.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow"><i class="fa-solid fa-compass"></i> Career pathways</div>
+          <h2>Practical AI learning for your next step.</h2>
+        </div>
+        <div class="grid">
+          <article class="card"><h3>Career transformation</h3><p>Build on your existing experience and develop practical GenAI and Agentic AI capabilities in 30 days.</p></article>
+          <article class="card"><h3>Job-focused learning</h3><p>Learn AI skills, build real projects, and prepare for your next AI career opportunity.</p></article>
+          <article class="card"><h3>Fresh graduate readiness</h3><p>Go beyond a degree with applied AI practice and projects to help demonstrate your skills.</p></article>
+          <article class="card"><h3>Experienced professionals</h3><p>Upgrade your IT career with GenAI, AI agents, RAG, and Agentic AI.</p></article>
+          <article class="card"><h3>Career switchers</h3><p>Explore an AI career transition by building relevant skills and a portfolio of work.</p></article>
+          <article class="card"><h3>Career guidance</h3><p>Get guidance on presenting your projects, refining your profile, and preparing for AI interviews.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="career-support">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow"><i class="fa-solid fa-user-check"></i> One-to-one career support</div>
+          <h2>Get personal guidance for your job search and profile.</h2>
+          <p>Alongside AI training, WittyMinds Technologies offers focused consultations to help you clarify your job-search direction, strengthen your professional profile, and review and improve your resume.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <i class="fa-solid fa-compass"></i>
+            <h3>Job and career consultation</h3>
+            <p>Discuss your goals, career direction, AI skill alignment, and practical next steps with a one-to-one consultant.</p>
+            <a class="card-link" href="one-to-one-tech-consultation.html">Explore job consultation →</a>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-user-pen"></i>
+            <h3>Profile upgrade consultation</h3>
+            <p>Get guidance on profile positioning, role alignment, recruiter-facing messaging, and improving how you present your experience.</p>
+            <a class="card-link" href="resume-visibility-consultation.html">Explore profile consultation →</a>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-file-circle-check"></i>
+            <h3>Resume validation and upgrade</h3>
+            <p>Review your resume for structure, role-relevant keywords, project impact, and opportunities to make your experience clearer.</p>
+            <a class="card-link" href="resume-visibility-consultation.html">Explore resume review →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact" id="contact">
+        <div>
+          <div class="eyebrow"><i class="fa-solid fa-comments"></i> Start a conversation</div>
+          <h2>Ready to become AI-ready?</h2>
+          <p>Contact WittyMinds Technologies to discuss the programme, your goals, and the agreed learning milestones.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/918971599350?text=Hi%20WittyMinds%20Technologies%2C%20I%27d%20like%20to%20learn%20about%20the%2030-Day%20AI%20Career%20Transformation%20Programme." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp: +91 8971599350</a>
+          <a class="btn btn-secondary" href="mailto:admin@wittymindstech.com?subject=AI%20Career%20Acceleration%20Academy"><i class="fa-solid fa-envelope"></i> Email the team</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="year"></span> WittyMinds Technologies. All rights reserved.</span>
+      <div class="footer-links">
+        <span>Training provider: WittyMinds Technologies</span>
+        <span>Trainer: Gaurav S</span>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/918971599350" target="_blank" rel="noopener noreferrer" aria-label="Chat with WittyMinds Technologies on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24/7 Business Automation Framework | WittyMinds Technologies</title>
+  <meta name="description" content="Keep your business moving around the clock with secure, custom AI agents, workflow automation, and full-stack applications from WittyMinds Technologies." />
+  <meta name="keywords" content="24/7 business automation, Agentic AI, GenAI, MCP, n8n, AI agents, business workflow automation, WittyMinds Technologies" />
+  <link rel="canonical" href="https://wittymindstech.github.io/business-automation-framework.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="24/7 Business Automation Framework | WittyMinds Technologies" />
+  <meta property="og:description" content="AI agents that welcome customers, handle routine workflows, and keep your business moving while you sleep or take a vacation." />
+  <meta property="og:url" content="https://wittymindstech.github.io/business-automation-framework.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --bg: #060b16;
+      --surface: rgba(14, 21, 38, 0.82);
+      --text: #edf4ff;
+      --muted: #a9b8ce;
+      --accent: #22d3ee;
+      --accent-2: #6366f1;
+      --border: rgba(148, 163, 184, 0.24);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(34, 211, 238, 0.14), transparent 34%),
+        radial-gradient(circle at 88% 20%, rgba(99, 102, 241, 0.18), transparent 32%),
+        linear-gradient(145deg, #040914 0%, #0a1222 50%, #0f1a31 100%);
+      color: var(--text);
+      font: 16px/1.65 'Manrope', sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, .brand { font-family: 'Outfit', sans-serif; line-height: 1.2; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin: 0 0 14px; }
+    p { color: var(--muted); margin: 0 0 16px; }
+    .container { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .topbar { position: sticky; top: 0; z-index: 5; background: rgba(7, 12, 24, .92); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; font-size: 1.08rem; color: #fff; }
+    .brand span { color: #34d399; }
+    .nav-links { display: flex; align-items: center; gap: 22px; color: var(--muted); font-weight: 700; }
+    .nav-links a:hover, footer a:hover { color: #fff; }
+    .hero { padding: 86px 0 68px; }
+    .hero-card {
+      padding: clamp(24px, 5vw, 56px);
+      border: 1px solid rgba(34, 211, 238, .32);
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(34, 211, 238, .1), rgba(99, 102, 241, .14), rgba(14, 21, 38, .82));
+      box-shadow: 0 24px 70px rgba(0, 0, 0, .28);
+    }
+    .hero-image { width: 100%; max-height: 430px; margin-top: 30px; border: 1px solid var(--border); border-radius: 18px; object-fit: cover; object-position: center 45%; }
+    .eyebrow { display: inline-flex; gap: 9px; align-items: center; color: #9cecf5; font-size: .85rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 16px; }
+    h1 { max-width: 860px; font-size: clamp(2.4rem, 6vw, 4.7rem); margin: 0 0 18px; }
+    .hero p { max-width: 760px; font-size: clamp(1.05rem, 2vw, 1.22rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 9px; padding: 13px 19px; border-radius: 11px; font-weight: 800; transition: transform .2s ease, box-shadow .2s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { color: #061021; background: linear-gradient(90deg, var(--accent), #8b5cf6); box-shadow: 0 12px 26px rgba(79, 70, 229, .3); }
+    .btn-whatsapp { color: #052e1a; background: #4ade80; }
+    .section { padding: 68px 0; }
+    .section-alt { background: rgba(8, 18, 36, .72); border-block: 1px solid rgba(255,255,255,.07); }
+    .section-intro { max-width: 760px; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card { padding: 23px; border: 1px solid var(--border); border-radius: 17px; background: var(--surface); }
+    .card i { color: var(--accent); font-size: 1.25rem; margin-bottom: 13px; }
+    .card h3 { margin: 0 0 9px; font-size: 1.2rem; }
+    .card p { margin: 0; }
+    .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; counter-reset: step; }
+    .step { padding: 20px; border-top: 2px solid rgba(34, 211, 238, .55); background: rgba(255,255,255,.04); border-radius: 0 0 14px 14px; }
+    .step::before { counter-increment: step; content: "0" counter(step); color: #67e8f9; font-weight: 800; letter-spacing: .08em; }
+    .step h3 { margin: 12px 0 8px; }
+    .step p { margin: 0; font-size: .94rem; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; margin: 22px 0 0; }
+    .tag-list li { border: 1px solid var(--border); border-radius: 999px; padding: 8px 13px; color: #dce8f8; background: rgba(255,255,255,.045); font-size: .9rem; }
+    .company-card { max-width: 850px; }
+    .promise { padding: 32px; border-left: 4px solid var(--accent); border-radius: 0 18px 18px 0; background: linear-gradient(110deg, rgba(34, 211, 238, .12), rgba(99, 102, 241, .1)); }
+    .promise h2 { margin-bottom: 10px; }
+    .promise p { margin: 0; color: #dce8f8; font-size: 1.1rem; font-weight: 700; }
+    .story-image { width: 100%; height: 100%; min-height: 260px; max-height: 360px; border: 1px solid var(--border); border-radius: 17px; object-fit: cover; }
+    .story-card { padding: 0; overflow: hidden; }
+    .story-card p { padding: 18px 20px; margin: 0; }
+    .cost-note { display: inline-flex; gap: 9px; align-items: flex-start; margin: 0 0 16px; padding: 10px 14px; border: 1px solid rgba(52, 211, 153, .35); border-radius: 10px; background: rgba(52, 211, 153, .09); color: #b7f7db; font-weight: 700; }
+    .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px; border: 1px solid rgba(34,211,238,.32); border-radius: 20px; background: linear-gradient(135deg, rgba(34,211,238,.1), rgba(99,102,241,.12)); }
+    .contact h2 { margin-bottom: 9px; }
+    .contact p { margin: 0; }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 34px; background: rgba(4, 9, 20, .58); }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: .92rem; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .whatsapp-float { position: fixed; right: 20px; bottom: 20px; z-index: 6; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: #25d366; box-shadow: 0 10px 28px rgba(0,0,0,.35); font-size: 1.8rem; }
+    .whatsapp-float:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .contact { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 560px) {
+      .nav { align-items: flex-start; flex-direction: column; justify-content: center; padding: 14px 0; gap: 8px; }
+      .nav-links { flex-wrap: wrap; gap: 8px 16px; font-size: .9rem; }
+      .hero { padding: 42px 0; }
+      .grid, .steps { grid-template-columns: 1fr; }
+      .footer-row { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">wiTTyMinds<span> Technologies</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="#contact">Book a demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-card">
+        <div class="eyebrow"><i class="fa-solid fa-moon"></i> Built for entrepreneurs, business owners, and service providers</div>
+        <h1>Build Once. Automate. Grow While You Sleep.</h1>
+        <p class="cost-note"><i class="fa-solid fa-arrow-trend-down"></i> It can also help reduce your business&rsquo;s or service&rsquo;s call-center and support costs.</p>
+        <p>I help entrepreneurs, coaches, consultants and businesses build Agentic AI-powered products, apps, websites and intelligent service systems that automate operations, engage customers and keep their businesses running 24/7 — even while they sleep, travel or take a vacation.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/918971599350?text=Hi%20WittyMinds%20Technologies%2C%20I%27d%20like%20to%20book%20a%20demo%20of%20the%2024%2F7%20Business%20Automation%20Framework." target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calendar-check"></i> Book a demo call</a>
+          <a class="btn btn-whatsapp" href="mailto:admin@wittymindstech.com?subject=24%2F7%20Business%20Automation%20Framework%20demo"><i class="fa-solid fa-envelope"></i> Email our team</a>
+        </div>
+        <img class="hero-image" src="https://images.pexels.com/photos/5992537/pexels-photo-5992537.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Taking a quiet break by the water while business systems keep running" fetchpriority="high" />
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container promise">
+        <div class="eyebrow"><i class="fa-solid fa-infinity"></i> The promise</div>
+        <h2>Your Business Shouldn't Stop When You Do.</h2>
+        <p>Powered by Agentic AI. Built around your business. Designed to work 24/7.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow"><i class="fa-solid fa-headset"></i> Always-on customer experience</div>
+          <h2>Let AI handle the first steps—so your team can focus on the important ones.</h2>
+          <p>Customers can ask questions, explore your services, request quotes, book appointments, or share their details at any hour. Your tailored agent can respond using approved business information, connect with your tools, and hand off complex requests to your team.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <i class="fa-solid fa-comments"></i>
+            <h3>Talk with every visitor</h3>
+            <p>Conversational AI on your website or app answers common questions and guides customers to relevant next steps.</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-gears"></i>
+            <h3>Move workflows forward</h3>
+            <p>Connect customer conversations to lead capture, scheduling, support, internal notifications, and other agreed workflows.</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-people-arrows-left-right"></i>
+            <h3>Keep people in the loop</h3>
+            <p>Route sensitive, unusual, or high-value requests to your team with the context they need to follow up.</p>
+          </article>
+        </div>
+        <div class="grid" style="margin-top: 20px;">
+          <article class="card story-card">
+            <img class="story-image" src="https://images.pexels.com/photos/8052853/pexels-photo-8052853.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Entrepreneur working remotely while seated on the sand" loading="lazy" />
+            <p>Stay connected to your business from wherever life takes you.</p>
+          </article>
+          <article class="card story-card">
+            <img class="story-image" src="https://images.pexels.com/photos/7709182/pexels-photo-7709182.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Colleagues working together in a modern office" loading="lazy" />
+            <p>Automate routine support workflows while keeping your team connected and in control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow"><i class="fa-solid fa-diagram-project"></i> Designed around your business</div>
+          <h2>From the first customer message to a completed workflow.</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <h3>Customer starts a conversation</h3>
+            <p>A visitor chats through your website or app using natural language.</p>
+          </article>
+          <article class="step">
+            <h3>Agent understands the request</h3>
+            <p>The AI uses your approved knowledge and business rules to identify the right next step.</p>
+          </article>
+          <article class="step">
+            <h3>Connected tools take action</h3>
+            <p>Automations can update systems, create a follow-up, or notify the right person—with permissions designed for your workflow.</p>
+          </article>
+          <article class="step">
+            <h3>Your team stays informed</h3>
+            <p>When human judgment is needed, the conversation is handed over with useful context.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow"><i class="fa-solid fa-layer-group"></i> Technology that fits your stack</div>
+          <h2>Agentic AI, connected to the systems you already use.</h2>
+          <p>We choose the right components for your use case, integrate with existing services where practical, and build the complete customer-facing product when you need one.</p>
+          <ul class="tag-list" aria-label="Technology capabilities">
+            <li>Agentic AI frameworks</li>
+            <li>Generative AI</li>
+            <li>Model Context Protocol (MCP)</li>
+            <li>n8n workflow automation</li>
+            <li>APIs &amp; business integrations</li>
+            <li>Azure</li>
+            <li>AWS</li>
+            <li>Google Cloud Platform</li>
+          </ul>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Security and reliability by design</h3>
+            <p>We plan access controls, secure integrations, monitoring, and human review around the sensitivity and needs of your workflows. Reliability is engineered and tested for your agreed requirements.</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-cloud"></i>
+            <h3>Cloud deployment options</h3>
+            <p>Deploy on Azure, AWS, or Google Cloud Platform based on your existing environment, technical requirements, and preferred operating model.</p>
+          </article>
+          <article class="card">
+            <i class="fa-solid fa-laptop-mobile"></i>
+            <h3>Full-stack, multi-platform delivery</h3>
+            <p>Build a connected experience for web, iOS, Android, or desktop, with backend services and integrations shaped to the product.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="card company-card">
+          <div class="eyebrow"><i class="fa-solid fa-building"></i> About WittyMinds Technologies</div>
+          <h2>Your partner from business idea to production-ready technology.</h2>
+          <p>WittyMinds Technologies works with entrepreneurs, business owners, and teams to design and deliver practical technology—from AI and workflow automation to full-stack applications, cloud solutions, and cybersecurity. We work with you to understand your processes, define appropriate human oversight, and build a solution that fits your goals.</p>
+          <p>Our wider services also include app and web development, AI/ML and GenAI solutions, cloud computing, cybersecurity, digital marketing, and technology education.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div>
+          <div class="eyebrow"><i class="fa-solid fa-calendar-days"></i> Start with a conversation</div>
+          <h2>See what 24/7 automation could look like for your business.</h2>
+          <p>Book a demo call and tell us about your customers, workflows, and goals.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/918971599350?text=Hi%20WittyMinds%20Technologies%2C%20I%27d%20like%20to%20book%20a%20demo%20of%20the%2024%2F7%20Business%20Automation%20Framework." target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calendar-check"></i> Book a demo call</a>
+          <a class="btn btn-whatsapp" href="tel:+918971599350"><i class="fa-solid fa-phone"></i> +91 8971599350</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© <span id="year"></span> WittyMinds Technologies. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="mailto:admin@wittymindstech.com">admin@wittymindstech.com</a>
+        <a href="https://wa.me/918971599350" target="_blank" rel="noopener noreferrer">WhatsApp: +91 8971599350</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/918971599350" target="_blank" rel="noopener noreferrer" aria-label="Chat with WittyMinds Technologies on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
