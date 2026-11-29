@@ -77,6 +77,19 @@
     .step::before { counter-increment: step; content: "0" counter(step); color: #67e8f9; font-weight: 800; letter-spacing: .08em; }
     .step h3 { margin: 12px 0 8px; }
     .step p { margin: 0; font-size: .94rem; }
+    .journey-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; counter-reset: journey; }
+    .journey-step { position: relative; min-height: 220px; padding: 22px 18px; border: 1px solid rgba(34, 211, 238, .28); border-radius: 18px; background: linear-gradient(155deg, rgba(34, 211, 238, .1), rgba(14, 21, 38, .92) 58%); box-shadow: 0 14px 34px rgba(0, 0, 0, .18); }
+    .journey-step::before { counter-increment: journey; content: "0" counter(journey); display: grid; width: 38px; height: 38px; place-items: center; margin-bottom: 20px; border: 1px solid rgba(103, 232, 249, .4); border-radius: 12px; background: rgba(34, 211, 238, .12); color: #67e8f9; font-weight: 800; }
+    .journey-step:not(:nth-child(3)):not(:last-child)::after { content: "\2192"; position: absolute; z-index: 1; top: 50%; right: -17px; width: 20px; color: #67e8f9; font-size: 1.25rem; font-weight: 800; text-align: center; transform: translateY(-50%); }
+    .journey-step:nth-child(3)::after { content: "\2193"; position: absolute; z-index: 1; right: 18px; bottom: -24px; color: #67e8f9; font-size: 1.25rem; font-weight: 800; }
+    .journey-step:nth-child(4) { grid-column: 3; grid-row: 2; }
+    .journey-step:nth-child(5) { grid-column: 2; grid-row: 2; }
+    .journey-step:nth-child(6) { grid-column: 1; grid-row: 2; }
+    .journey-flow .journey-step:nth-child(4):not(:last-child)::after, .journey-flow .journey-step:nth-child(5):not(:last-child)::after { content: "\2190"; left: -17px; right: auto; }
+    .journey-step h3 { margin: 0 0 9px; font-size: 1.12rem; }
+    .journey-step p { margin: 0; font-size: .92rem; }
+    .journey-outcome { margin-top: 20px; padding: 18px 22px; border: 1px solid rgba(52, 211, 153, .3); border-radius: 14px; background: rgba(52, 211, 153, .08); color: #c9f8df; }
+    .journey-outcome strong { color: #fff; }
     .tag-list { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; margin: 22px 0 0; }
     .tag-list li { border: 1px solid var(--border); border-radius: 999px; padding: 8px 13px; color: #dce8f8; background: rgba(255,255,255,.045); font-size: .9rem; }
     .company-card { max-width: 850px; }
@@ -98,13 +111,20 @@
     @media (max-width: 800px) {
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .journey-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .journey-step { min-height: 190px; }
+      .journey-step:nth-child(n) { grid-column: auto; grid-row: auto; }
+      .journey-flow .journey-step:nth-child(n):not(:last-child)::after { content: "\2192"; top: 50%; right: -17px; bottom: auto; left: auto; transform: translateY(-50%); }
+      .journey-flow .journey-step:nth-child(2):not(:last-child)::after, .journey-flow .journey-step:nth-child(4):not(:last-child)::after { content: "\2193"; top: auto; right: 18px; bottom: -24px; left: auto; }
       .contact { align-items: flex-start; flex-direction: column; }
     }
     @media (max-width: 560px) {
       .nav { align-items: flex-start; flex-direction: column; justify-content: center; padding: 14px 0; gap: 8px; }
       .nav-links { flex-wrap: wrap; gap: 8px 16px; font-size: .9rem; }
       .hero { padding: 42px 0; }
-      .grid, .steps { grid-template-columns: 1fr; }
+      .grid, .steps, .journey-flow { grid-template-columns: 1fr; }
+      .journey-step { min-height: auto; }
+      .journey-flow .journey-step:nth-child(n):not(:last-child)::after { content: "\2193"; top: auto; right: 18px; bottom: -24px; left: auto; transform: none; }
       .footer-row { align-items: flex-start; flex-direction: column; }
     }
   </style>
@@ -154,8 +174,8 @@
         <div class="grid">
           <article class="card">
             <i class="fa-solid fa-comments"></i>
-            <h3>Talk with every visitor</h3>
-            <p>Conversational AI on your website or app answers common questions and guides customers to relevant next steps.</p>
+            <h3>Chat, voice, or video avatar</h3>
+            <p>An AI agent can talk with customers in chat, audio, or an AI avatar video experience, understand what they need, and guide them to the right product or service sales page.</p>
           </article>
           <article class="card">
             <i class="fa-solid fa-gears"></i>
@@ -184,27 +204,37 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-intro">
-          <div class="eyebrow"><i class="fa-solid fa-diagram-project"></i> Designed around your business</div>
-          <h2>From the first customer message to a completed workflow.</h2>
+          <div class="eyebrow"><i class="fa-solid fa-diagram-project"></i> A connected customer journey</div>
+          <h2>From first visit to the right product—and the next best action.</h2>
+          <p>Give every customer a guided path through your website or app. Your AI agent can discover what they need, share useful information, recommend relevant products or services, and help them take the next step.</p>
         </div>
-        <div class="steps">
-          <article class="step">
-            <h3>Customer starts a conversation</h3>
-            <p>A visitor chats through your website or app using natural language.</p>
-          </article>
-          <article class="step">
-            <h3>Agent understands the request</h3>
-            <p>The AI uses your approved knowledge and business rules to identify the right next step.</p>
-          </article>
-          <article class="step">
-            <h3>Connected tools take action</h3>
-            <p>Automations can update systems, create a follow-up, or notify the right person—with permissions designed for your workflow.</p>
-          </article>
-          <article class="step">
-            <h3>Your team stays informed</h3>
-            <p>When human judgment is needed, the conversation is handed over with useful context.</p>
-          </article>
-        </div>
+        <ol class="journey-flow" aria-label="Customer journey from website visit to follow-up">
+          <li class="journey-step">
+            <h3>Arrive on your website or app</h3>
+            <p>A customer discovers your business and opens the agent right where they are browsing.</p>
+          </li>
+          <li class="journey-step">
+            <h3>Meet your AI agent</h3>
+            <p>Start a conversation by chat, audio, or an AI avatar video mode—whichever experience you choose to offer.</p>
+          </li>
+          <li class="journey-step">
+            <h3>Talk through their needs</h3>
+            <p>The agent asks helpful questions to understand goals, preferences, budget, or other requirements.</p>
+          </li>
+          <li class="journey-step">
+            <h3>Get useful, tailored answers</h3>
+            <p>Using your approved information and connected sources, the agent can research a request and provide relevant, custom guidance.</p>
+          </li>
+          <li class="journey-step">
+            <h3>Find the right product or service</h3>
+            <p>See relevant recommendations and get guided directly to the matching product or service sales page.</p>
+          </li>
+          <li class="journey-step">
+            <h3>Take action and follow up</h3>
+            <p>Continue to purchase, book, request a quote, or contact your team. The agent can help trigger agreed follow-ups and hand off when needed.</p>
+          </li>
+        </ol>
+        <div class="journey-outcome"><strong>The journey keeps going:</strong> customers can return with new questions, and your agent can guide them to another useful answer, recommendation, or next step.</div>
       </div>
     </section>
 
