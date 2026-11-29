@@ -86,6 +86,8 @@
     .journey-step:nth-child(5) { grid-column: 2; grid-row: 2; }
     .journey-step:nth-child(6) { grid-column: 1; grid-row: 2; }
     .journey-flow .journey-step:nth-child(4):not(:last-child)::after, .journey-flow .journey-step:nth-child(5):not(:last-child)::after { content: "\2190"; left: -17px; right: auto; }
+    .journey-step:nth-child(7) { grid-column: 1; grid-row: 3; }
+    .journey-flow .journey-step:nth-child(6):not(:last-child)::after { content: "\2193"; top: auto; right: 18px; bottom: -24px; left: auto; transform: none; }
     .journey-step h3 { margin: 0 0 9px; font-size: 1.12rem; }
     .journey-step p { margin: 0; font-size: .92rem; }
     .journey-outcome { margin-top: 20px; padding: 18px 22px; border: 1px solid rgba(52, 211, 153, .3); border-radius: 14px; background: rgba(52, 211, 153, .08); color: #c9f8df; }
@@ -115,7 +117,7 @@
       .journey-step { min-height: 190px; }
       .journey-step:nth-child(n) { grid-column: auto; grid-row: auto; }
       .journey-flow .journey-step:nth-child(n):not(:last-child)::after { content: "\2192"; top: 50%; right: -17px; bottom: auto; left: auto; transform: translateY(-50%); }
-      .journey-flow .journey-step:nth-child(2):not(:last-child)::after, .journey-flow .journey-step:nth-child(4):not(:last-child)::after { content: "\2193"; top: auto; right: 18px; bottom: -24px; left: auto; }
+      .journey-flow .journey-step:nth-child(2):not(:last-child)::after, .journey-flow .journey-step:nth-child(4):not(:last-child)::after, .journey-flow .journey-step:nth-child(6):not(:last-child)::after { content: "\2193"; top: auto; right: 18px; bottom: -24px; left: auto; }
       .contact { align-items: flex-start; flex-direction: column; }
     }
     @media (max-width: 560px) {
@@ -205,33 +207,37 @@
       <div class="container">
         <div class="section-intro">
           <div class="eyebrow"><i class="fa-solid fa-diagram-project"></i> A connected customer journey</div>
-          <h2>From first visit to the right product—and the next best action.</h2>
-          <p>Give every customer a guided path through your website or app. Your AI agent can discover what they need, share useful information, recommend relevant products or services, and help them take the next step.</p>
+          <h2>Build your app or website. Add an AI agent. Guide customers 24/7.</h2>
+          <p>We can develop your iOS and Android apps or website, then connect an AI agent that talks with customers around the clock and guides them from their first question to the right product or service, purchase, or booking.</p>
         </div>
-        <ol class="journey-flow" aria-label="Customer journey from website visit to follow-up">
+        <ol class="journey-flow" aria-label="From app and web development to AI-guided customer purchases and bookings">
           <li class="journey-step">
-            <h3>Arrive on your website or app</h3>
-            <p>A customer discovers your business and opens the agent right where they are browsing.</p>
+            <h3>Build your digital experience</h3>
+            <p>Develop your website and customer-facing apps for iOS and Android, ready to showcase your business and services.</p>
           </li>
           <li class="journey-step">
-            <h3>Meet your AI agent</h3>
-            <p>Start a conversation by chat, audio, or an AI avatar video mode—whichever experience you choose to offer.</p>
+            <h3>Welcome each customer</h3>
+            <p>Customers arrive through your website or mobile app and can start a conversation while exploring.</p>
           </li>
           <li class="journey-step">
-            <h3>Talk through their needs</h3>
-            <p>The agent asks helpful questions to understand goals, preferences, budget, or other requirements.</p>
+            <h3>Connect with an AI agent 24/7</h3>
+            <p>Offer always-on conversations through chat, audio, or an AI avatar video experience.</p>
           </li>
           <li class="journey-step">
-            <h3>Get useful, tailored answers</h3>
-            <p>Using your approved information and connected sources, the agent can research a request and provide relevant, custom guidance.</p>
+            <h3>Understand what they need</h3>
+            <p>The agent talks with customers, asks helpful questions, and understands their goals, preferences, and requirements.</p>
           </li>
           <li class="journey-step">
-            <h3>Find the right product or service</h3>
-            <p>See relevant recommendations and get guided directly to the matching product or service sales page.</p>
+            <h3>Research and personalize</h3>
+            <p>Using your approved information and connected sources, the agent can research requests and give relevant, custom answers.</p>
           </li>
           <li class="journey-step">
-            <h3>Take action and follow up</h3>
-            <p>Continue to purchase, book, request a quote, or contact your team. The agent can help trigger agreed follow-ups and hand off when needed.</p>
+            <h3>Show the right offering</h3>
+            <p>Recommend relevant products or services and guide customers to the matching sales or service page.</p>
+          </li>
+          <li class="journey-step">
+            <h3>Help them buy or book</h3>
+            <p>Guide customers toward purchasing a product, booking a service, requesting a quote, or reaching your team for follow-up.</p>
           </li>
         </ol>
         <div class="journey-outcome"><strong>The journey keeps going:</strong> customers can return with new questions, and your agent can guide them to another useful answer, recommendation, or next step.</div>
