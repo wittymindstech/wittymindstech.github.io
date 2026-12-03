@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our AI Demo | WittyMinds Technologies</title>
+  <meta name="description" content="Watch the WittyMinds Technologies demo of a human-like AI assistant and explore our collaboration with Global AI Mentor." />
+  <link rel="canonical" href="https://wittymindstech.github.io/ai-demo.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Our AI Demo | WittyMinds Technologies" />
+  <meta property="og:description" content="See a demo of our human-like AI assistant." />
+  <meta property="og:url" content="https://wittymindstech.github.io/ai-demo.html" />
+  <meta property="og:image" content="https://wittymindstech.github.io/assets/images/videos/global-ai-mentor-v4-poster.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --text: #edf4ff;
+      --muted: #a9b8ce;
+      --accent: #22d3ee;
+      --border: rgba(148, 163, 184, .24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(34, 211, 238, .14), transparent 34%),
+        radial-gradient(circle at 88% 20%, rgba(99, 102, 241, .18), transparent 32%),
+        linear-gradient(145deg, #040914 0%, #0a1222 50%, #0f1a31 100%);
+      color: var(--text);
+      font: 16px/1.65 'Manrope', sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, .brand { font-family: 'Outfit', sans-serif; line-height: 1.2; }
+    .container { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .topbar { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--border); background: rgba(7, 12, 24, .92); backdrop-filter: blur(14px); }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { color: #fff; font-size: 1.08rem; font-weight: 800; }
+    .brand span { color: #34d399; }
+    .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; color: var(--muted); font-weight: 700; }
+    .nav-links a:hover, footer a:hover { color: #fff; }
+    main { padding: clamp(36px, 7vw, 82px) 0; }
+    .demo-panel {
+      padding: clamp(24px, 5vw, 56px);
+      border: 1px solid rgba(34, 211, 238, .32);
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(34, 211, 238, .1), rgba(99, 102, 241, .14), rgba(14, 21, 38, .82));
+      box-shadow: 0 24px 70px rgba(0, 0, 0, .28);
+    }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 14px; color: #9cecf5; font-size: .85rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0 0 12px; font-size: clamp(2.4rem, 6vw, 4.4rem); }
+    h2 { margin: 0 0 12px; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+    p { max-width: 760px; margin: 0 0 24px; color: var(--muted); }
+    .demo-video { display: block; width: 100%; max-height: 72vh; margin: 28px 0 24px; aspect-ratio: 16 / 9; border: 1px solid var(--border); border-radius: 16px; background: #020617; object-fit: contain; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; }
+    .action-link { display: inline-flex; align-items: center; gap: 9px; color: #9cecf5; font-weight: 800; }
+    .action-link:hover { color: #fff; }
+    .action-link-primary { padding: 12px 17px; border-radius: 11px; background: linear-gradient(90deg, var(--accent), #8b5cf6); color: #061021; }
+    .action-link-primary:hover { color: #061021; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    footer { border-top: 1px solid var(--border); padding: 24px 0; background: rgba(4, 9, 20, .58); color: var(--muted); font-size: .92rem; }
+    @media (max-width: 600px) {
+      .nav { align-items: flex-start; flex-direction: column; justify-content: center; padding: 14px 0; gap: 8px; }
+      .nav-links { gap: 8px 16px; font-size: .9rem; }
+      .demo-video { max-height: 55vh; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">wiTTyMinds<span> Technologies</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="business-automation-framework.html">Business Automation</a>
+        <a href="https://globalaimentor.com/" target="_blank" rel="noopener noreferrer">Global AI Mentor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container demo-panel">
+      <div class="eyebrow"><i class="fa-solid fa-play" aria-hidden="true"></i> Human-like AI assistant</div>
+      <h1>Our AI Demo</h1>
+      <h2>See Our Demo AI Human Like Assistant</h2>
+      <p>Watch our AI assistant demo, then explore our collaboration with Global AI Mentor.</p>
+      <video class="demo-video" controls preload="metadata" playsinline poster="assets/images/videos/global-ai-mentor-v4-poster.jpg" aria-label="Demo of our human-like AI assistant">
+        <source src="assets/images/videos/global-ai-mentor-v4-web.mp4" type="video/mp4" />
+        Your browser does not support HTML video.
+        <a href="assets/images/videos/global-ai-mentor-v4-web.mp4">Open the AI assistant demo video.</a>
+      </video>
+      <div class="actions">
+        <a class="action-link action-link-primary" href="https://globalaimentor.com/" target="_blank" rel="noopener noreferrer">Check our collaborations <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="action-link" href="business-automation-framework.html">Explore 24/7 business automation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> WittyMinds Technologies. All rights reserved.</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
